@@ -56,7 +56,7 @@
   },
   "dependencies": {
     "@nodots/backgammon-api-utils": "^1.0.0",
-    "@nodots/backgammon-core": "^1.0.0",
+    "@nodots/backgammon-core": "^1.0.5",
     "@nodots/backgammon-engine-protocol": "^0.2.3",
     "@nodots/backgammon-types": "^1.0.5",
     "@nodots/gnubg-hints": "^1.0.0",
